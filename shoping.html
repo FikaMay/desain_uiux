@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List - Simple Shopping List</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons (optional, for better lo-fi look) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="header">Shopping List</div>
+        <div class="content">
+            <div id="itemList" class="shopping-list">
+                <!-- Example items -->
+                <div class="list-item">
+                    <input type="checkbox">
+                    <span>Milk</span>
+                    <button class="delete-button">✖</button>
+                </div>
+                <div class="list-item">
+                    <input type="checkbox">
+                    <span>Bread</span>
+                    <button class="delete-button">✖</button>
+                </div>
+                <div class="list-item">
+                    <input type="checkbox">
+                    <span>Eggs</span>
+                    <button class="delete-button">✖</button>
+                </div>
+            </div>
+
+            <div class="add-item-section">
+                <input type="text" placeholder="Add new item...">
+                <button class="button">Add</button>
+            </div>
+        </div>
+        <div class="navigation-bar">
+            <a href="shoping.html" class="active">
+                <i class="fas fa-list-ul nav-icon"></i>
+                List
+            </a>
+            <a href="category.html">
+                <i class="fas fa-tag nav-icon"></i>
+                Category
+            </a>
+            <a href="history.html">
+                <i class="fas fa-history nav-icon"></i>
+                History
+            </a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Register - Simple Shopping List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="header">Simple Shopping List</div>
+        <div class="content">
+            <div class="tab-buttons">
+                <div class="tab-button" id="loginTab">Login</div>
+                <div class="tab-button" id="registerTab">Register</div>
+            </div>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" placeholder="your@example.com">
+                </div>
+                <div class="input-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="******">
+                </div>
+                <button type="submit" class="button" id="loginButton">Login</button>
+            </form>
+
+            <form id="registerForm" style="display:none;">
+                <div class="input-group">
+                    <label for="registerName">Name</label>
+                    <input type="text" id="registerName" placeholder="Your Name">
+                </div>
+                <div class="input-group">
+                    <label for="registerEmail">Email</label>
+                    <input type="email" id="registerEmail" placeholder="your@example.com">
+                </div>
+                <div class="input-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" placeholder="******">
+                </div>
+                <button type="submit" class="button button-secondary" id="registerButton" style="display:none;">Register</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

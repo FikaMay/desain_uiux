@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.mobile-frame {
+    width: 375px; /* Common mobile width */
+    height: 812px; /* Common mobile height */
+    border: 10px solid #333;
+    border-radius: 36px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-color: #f5f5f5;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}
+
+.content {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.input-group input[type="text"],
+.input-group input[type="email"],
+.input-group input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+.button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #4CAF50; /* Green */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover {
+    background-color: #45a049;
+}
+
+.button-secondary {
+    background-color: #007bff; /* Blue */
+}
+
+.button-secondary:hover {
+    background-color: #0056b3;
+}
+
+.tab-buttons {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tab-buttons .tab-button {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+    margin-right: -1px; /* Overlap borders */
+}
+
+.tab-buttons .tab-button:last-child {
+    margin-right: 0;
+}
+
+.tab-buttons .tab-button.active {
+    background-color: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+    font-weight: bold;
+}
+
+.tab-buttons .tab-button:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.tab-buttons .tab-button:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.list-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.list-item:last-child {
+    border-bottom: none;
+}
+
+.list-item input[type="checkbox"] {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+    accent-color: #4CAF50;
+}
+
+.list-item span {
+    flex-grow: 1;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.list-item .delete-button {
+    background: none;
+    border: none;
+    color: #dc3545; /* Red */
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+.add-item-section {
+    display: flex;
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.add-item-section input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.add-item-section .button {
+    width: auto;
+    padding: 10px 20px;
+    font-size: 1em;
+}
+
+.navigation-bar {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-top: 1px solid #eee;
+    background-color: #f5f5f5;
+}
+
+.navigation-bar a {
+    text-decoration: none;
+    color: #555;
+    font-size: 0.9em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.navigation-bar a.active {
+    color: #4CAF50;
+}
+
+/* Simple icons for navigation */
+.nav-icon {
+    font-size: 1.5em;
+}
+.nav-icon::before {
+    font-family: "Font Awesome 5 Free"; /* Placeholder for icon font */
+    font-weight: 900;
+}
+.nav-icon.list::before { content: "\f0ca"; /* fa-list-ul */ }
+.nav-icon.category::before { content: "\f02b"; /* fa-tag */ }
+.nav-icon.history::before { content: "\f1da"; /* fa-history */ }
+
+/* For history items */
+.history-item span {
+    color: #555;
+}
+.history-item .bought-date {
+    font-size: 0.8em;
+    color: #888;
+    margin-left: auto;
+}
